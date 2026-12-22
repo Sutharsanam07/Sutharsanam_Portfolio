@@ -28,38 +28,32 @@ function Skills() {
     {
       number: "01",
       title: "Programming Languages",
-      description: "Core languages used for software development and problem solving.",
+      description: "Programming and web markup languages listed in my resume.",
       skills: skills.languages,
     },
     {
       number: "02",
-      title: "Frontend",
-      description: "Interface development and modern user-focused web experiences.",
-      skills: skills.frontend,
+      title: "Libraries & Databases",
+      description: "Libraries and database technologies used in my projects.",
+      skills: skills.librariesAndDatabases,
     },
     {
       number: "03",
-      title: "Backend & APIs",
-      description: "Server-side logic and API-driven application architecture.",
-      skills: skills.backend,
-    },
-    {
-      number: "04",
-      title: "Databases",
-      description: "Data storage solutions and relational or document-based models.",
-      skills: skills.databases,
-    },
-    {
-      number: "05",
-      title: "Tools & Platforms",
-      description: "Development tools and platforms that streamline build workflows.",
+      title: "Tools",
+      description: "Development and productivity tools listed in my resume.",
       skills: skills.tools,
     },
     {
-      number: "06",
-      title: "Core Concepts",
-      description: "Engineering fundamentals that strengthen practical software design.",
+      number: "04",
+      title: "Concepts",
+      description: "Responsive web design and software development fundamentals.",
       skills: skills.concepts,
+    },
+    {
+      number: "05",
+      title: "Spoken Languages",
+      description: "Languages I speak.",
+      skills: skills.spokenLanguages,
     },
   ];
 

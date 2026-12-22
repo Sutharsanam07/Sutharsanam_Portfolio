@@ -31,7 +31,7 @@ function Certifications() {
         </div>
 
         <div className="certifications-grid">
-          {certifications.map((certificate, index) => (
+          {certifications.map((certificate) => (
             <div className="certification-card" key={certificate.title}>
               <div className="certification-icon">{certificate.icon}</div>
 

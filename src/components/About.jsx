@@ -20,8 +20,8 @@ function About() {
             </p>
 
             <p>
-              I enjoy learning new technologies, solving programming problems and
-              transforming ideas into useful products.
+              I am an adaptable entry-level IT candidate eager to contribute to
+              a team, learn new technologies and solve practical problems.
             </p>
           </div>
 
@@ -32,7 +32,7 @@ function About() {
             </div>
 
             <div className="stat-card">
-              <strong>05+</strong>
+              <strong>03</strong>
               <span>Projects</span>
             </div>
 

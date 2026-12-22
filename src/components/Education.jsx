@@ -22,7 +22,7 @@ function Education() {
               <h4>{edu.branch}</h4>
               <p className="education-college">{edu.college}</p>
               {edu.gpa ? (
-                <p className="education-gpa">GPA: {edu.gpa}</p>
+                <p className="education-gpa">CGPA: {edu.gpa}{edu.status ? ` | ${edu.status}` : ""}</p>
               ) : (
                 <p className="education-gpa">Percentage: {edu.percentage}</p>
               )}

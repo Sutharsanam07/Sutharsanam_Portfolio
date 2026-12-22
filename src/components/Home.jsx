@@ -35,12 +35,12 @@ function Home() {
 
         <h2 className="home-role">Computer Science Engineer</h2>
 
-        <h3 className="home-subtitle">Full Stack Developer</h3>
+        <h3 className="home-subtitle">Full Stack & Java Developer</h3>
 
         <p className="home-description">
-          I am a Computer Science and Engineering student passionate about software
-          development, full-stack web technologies, and building real-world
-          applications.
+          I am a Computer Science and Engineering student graduating in 2027,
+          building responsive web interfaces and Java applications with a
+          practical, learning-focused approach.
         </p>
 
         <div className="home-buttons">
